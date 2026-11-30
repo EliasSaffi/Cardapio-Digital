@@ -1,4 +1,17 @@
 # Casa & Café — Cardápio digital
+## Início rápido
+Requer Node.js 22.13+ (24 recomendado). Na pasta do projeto, execute em sequência:
+```powershell
+npm ci
+npm run build
+npm run db:local
+npm run dev -- --hostname 127.0.0.1
+```
+Depois abra no navegador:
+- Cardápio: http://127.0.0.1:5173/
+- Administração: http://127.0.0.1:5173/admin?s=casa
+
+Mantenha o terminal aberto enquanto usar o projeto. No Windows, `Iniciar.cmd` faz tudo isso com um duplo clique.
 
 Aplicação funcional para tablets e celulares, com React 19, TypeScript, Vinext/Vite, API no servidor, banco SQL Cloudflare D1 e fotografias no R2. A implantação usa Sites/Cloudflare Workers. O planejamento original sugeria tecnologias; esta implementação usa D1/SQLite em vez de PostgreSQL e sincronização a cada 10 segundos em vez de WebSocket. Dados e permissões são verificados no servidor.
 
