@@ -1,7 +1,8 @@
 # Casa & Café — Cardápio digital
 ## Início rápido
-Requer Node.js 22.13+ (24 recomendado). Na pasta do projeto, execute em sequência:
+Requer Node.js 22.13+ (24 recomendado). Os comandos devem ser executados dentro da pasta que contém o `package.json`. Se o terminal estiver em `C:\PROJETOS\Cardápio Digital`, entre primeiro em `cardapio`:
 ```powershell
+cd cardapio
 npm ci
 npm run build
 npm run db:local
