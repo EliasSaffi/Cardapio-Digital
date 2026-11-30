@@ -1,0 +1,102 @@
+{
+  "description": "Fotografias genéricas ilustrativas geradas por IA. Não representam produtos reais do estabelecimento; ingredientes e classificações exigem confirmação humana.",
+  "mode": "built-in",
+  "images": [
+    {
+      "file": "public/images/x-bacon.webp",
+      "sourceFile": "outputs/source-images/x-bacon.png",
+      "useCase": "photorealistic-natural",
+      "tool": "built-in image_gen",
+      "prompt": "Use case: photorealistic-natural. Asset type: foto ilustrativa para cardápio digital brasileiro. Crie uma fotografia gastronômica editorial realista de alta qualidade, composição quadrada, produto inteiro centralizado ocupando 70% do quadro, vista 3/4 levemente elevada. Prato cerâmico creme quando apropriado, mesa de madeira clara com fundo bege aconchegante e desfocado. Luz suave de janela lateral, tons naturais de café e caramelo, textura apetitosa sem brilho artificial. Não escreva texto, rótulos, marcas, logotipos ou marca d'água. Nenhuma pessoa ou mão. Uma fotografia única, sem colagem, sem divisão de painéis. Subject: Um único X-Bacon artesanal brasileiro: pão brioche dourado, hambúrguer bovino grelhado, queijo derretido, bacon crocante, alface, tomate e maionese. Sem batatas e sem acompanhamentos.",
+      "illustrative": true
+    },
+    {
+      "file": "public/images/orange-juice.webp",
+      "sourceFile": "outputs/source-images/orange-juice.png",
+      "useCase": "photorealistic-natural",
+      "tool": "built-in image_gen",
+      "prompt": "Use case: photorealistic-natural. Asset type: foto ilustrativa para cardápio digital brasileiro. Crie uma fotografia gastronômica editorial realista de alta qualidade, composição quadrada, produto inteiro centralizado ocupando 70% do quadro, vista 3/4 levemente elevada. Prato cerâmico creme quando apropriado, mesa de madeira clara com fundo bege aconchegante e desfocado. Luz suave de janela lateral, tons naturais de café e caramelo, textura apetitosa sem brilho artificial. Não escreva texto, rótulos, marcas, logotipos ou marca d'água. Nenhuma pessoa ou mão. Uma fotografia única, sem colagem, sem divisão de painéis. Subject: Um copo de vidro transparente contendo suco natural de laranja fresco, com polpa fina e pequena espuma natural. Uma metade de laranja como contexto discreto ao lado. Sem canudo, sem gelo e sem garrafa.",
+      "illustrative": true
+    },
+    {
+      "file": "public/images/vegan-burger.webp",
+      "sourceFile": "outputs/source-images/vegan-burger.png",
+      "useCase": "photorealistic-natural",
+      "tool": "built-in image_gen",
+      "prompt": "Use case: photorealistic-natural. Asset type: foto ilustrativa para cardápio digital brasileiro. Crie uma fotografia gastronômica editorial realista de alta qualidade, composição quadrada, produto inteiro centralizado ocupando 70% do quadro, vista 3/4 levemente elevada. Prato cerâmico creme quando apropriado, mesa de madeira clara com fundo bege aconchegante e desfocado. Luz suave de janela lateral, tons naturais de café e caramelo, textura apetitosa sem brilho artificial. Não escreva texto, rótulos, marcas, logotipos ou marca d'água. Nenhuma pessoa ou mão. Uma fotografia única, sem colagem, sem divisão de painéis. Subject: Um único hambúrguer vegano brasileiro: pão vegano macio, hambúrguer dourado e rústico de grão-de-bico, alface verde, tomate e molho vegetal claro. Sem queijo, sem bacon e sem ingredientes animais.",
+      "illustrative": true
+    },
+    {
+      "file": "public/images/cappuccino.webp",
+      "sourceFile": "outputs/source-images/cappuccino.png",
+      "useCase": "photorealistic-natural",
+      "tool": "built-in image_gen",
+      "prompt": "Use case: photorealistic-natural. Asset type: foto ilustrativa para cardápio digital brasileiro. Crie uma fotografia gastronômica editorial realista de alta qualidade, composição quadrada, produto inteiro centralizado ocupando 70% do quadro, vista 3/4 levemente elevada. Prato cerâmico creme quando apropriado, mesa de madeira clara com fundo bege aconchegante e desfocado. Luz suave de janela lateral, tons naturais de café e caramelo, textura apetitosa sem brilho artificial. Não escreva texto, rótulos, marcas, logotipos ou marca d'água. Nenhuma pessoa ou mão. Uma fotografia única, sem colagem, sem divisão de painéis. Subject: Uma xícara de cerâmica clara com cappuccino cremoso: café espresso, leite vaporizado, espuma de leite e uma leve pitada de canela. Xícara inteira com pires visível. Sem chocolate, sem chantilly e sem biscoitos.",
+      "illustrative": true
+    },
+    {
+      "file": "public/images/chocolate-cake.webp",
+      "sourceFile": "outputs/source-images/chocolate-cake.png",
+      "useCase": "photorealistic-natural",
+      "tool": "built-in image_gen",
+      "prompt": "Use case: photorealistic-natural. Asset type: foto ilustrativa para cardápio digital brasileiro. Crie uma fotografia gastronômica editorial realista de alta qualidade, composição quadrada, produto inteiro centralizado ocupando 70% do quadro, vista 3/4 levemente elevada. Prato cerâmico creme quando apropriado, mesa de madeira clara com fundo bege aconchegante e desfocado. Luz suave de janela lateral, tons naturais de café e caramelo, textura apetitosa sem brilho artificial. Não escreva texto, rótulos, marcas, logotipos ou marca d'água. Nenhuma pessoa ou mão. Uma fotografia única, sem colagem, sem divisão de painéis. Subject: Uma fatia generosa de bolo caseiro de chocolate de duas camadas com cobertura cremosa de chocolate, em prato de cerâmica creme. Miolo macio bem visível, sem frutas e sem recheios de outras cores.",
+      "illustrative": true
+    },
+    {
+      "file": "public/images/brigadeiro.webp",
+      "sourceFile": "outputs/source-images/brigadeiro.png",
+      "useCase": "photorealistic-natural",
+      "tool": "built-in image_gen",
+      "prompt": "Use case: photorealistic-natural. Asset type: foto ilustrativa para cardápio digital brasileiro. Crie uma fotografia gastronômica editorial realista de alta qualidade, composição quadrada, produto inteiro centralizado ocupando 70% do quadro, vista 3/4 levemente elevada. Prato cerâmico creme quando apropriado, mesa de madeira clara com fundo bege aconchegante e desfocado. Luz suave de janela lateral, tons naturais de café e caramelo, textura apetitosa sem brilho artificial. Não escreva texto, rótulos, marcas, logotipos ou marca d'água. Nenhuma pessoa ou mão. Uma fotografia única, sem colagem, sem divisão de painéis. Subject: Cinco brigadeiros brasileiros de chocolate, bolinhas feitas com leite condensado, cacau e manteiga, cobertas com granulado de chocolate escuro. Apresentados em forminhas de papel discretas sobre um pequeno prato de cerâmica creme.",
+      "illustrative": true
+    },
+    {
+      "file": "public/images/natural-sandwich.webp",
+      "sourceFile": "outputs/source-images/natural-sandwich.png",
+      "useCase": "photorealistic-natural",
+      "tool": "built-in image_gen",
+      "prompt": "Use case: photorealistic-natural. Asset type: foto ilustrativa para cardápio digital brasileiro. Crie uma fotografia gastronômica editorial realista de alta qualidade, composição quadrada, produto inteiro centralizado ocupando 70% do quadro, vista 3/4 levemente elevada. Prato cerâmico creme quando apropriado, mesa de madeira clara com fundo bege aconchegante e desfocado. Luz suave de janela lateral, tons naturais de café e caramelo, textura apetitosa sem brilho artificial. Não escreva texto, rótulos, marcas, logotipos ou marca d'água. Nenhuma pessoa ou mão. Uma fotografia única, sem colagem, sem divisão de painéis. Subject: Um sanduíche natural brasileiro feito com pão integral, frango desfiado cremoso, cenoura ralada e alface. Cortado em dois triângulos arrumados lado a lado com o recheio bem visível, em prato de cerâmica creme. Sem presunto e sem queijo.",
+      "illustrative": true
+    },
+    {
+      "file": "public/images/coxinha.webp",
+      "sourceFile": "outputs/source-images/coxinha.png",
+      "useCase": "photorealistic-natural",
+      "tool": "built-in image_gen",
+      "prompt": "Use case: photorealistic-natural. Asset type: foto ilustrativa para cardápio digital brasileiro. Crie uma fotografia gastronômica editorial realista de alta qualidade, composição quadrada, produto inteiro centralizado ocupando 70% do quadro, vista 3/4 levemente elevada. Prato cerâmico creme quando apropriado, mesa de madeira clara com fundo bege aconchegante e desfocado. Luz suave de janela lateral, tons naturais de café e caramelo, textura apetitosa sem brilho artificial. Não escreva texto, rótulos, marcas, logotipos ou marca d'água. Nenhuma pessoa ou mão. Uma fotografia única, sem colagem, sem divisão de painéis. Subject: Duas coxinhas brasileiras douradas de massa de trigo: uma inteira no formato de gota e outra cortada ao meio revelando recheio de frango desfiado. Prato de cerâmica creme. Sem molho, sem queijo e sem acompanhamentos.",
+      "illustrative": true
+    },
+    {
+      "file": "public/images/milkshake.webp",
+      "sourceFile": "outputs/source-images/milkshake.png",
+      "useCase": "photorealistic-natural",
+      "tool": "built-in image_gen",
+      "prompt": "Use case: photorealistic-natural. Asset type: foto ilustrativa para cardápio digital brasileiro. Crie uma fotografia gastronômica editorial realista de alta qualidade, composição quadrada, produto inteiro centralizado ocupando 70% do quadro, vista 3/4 levemente elevada. Prato cerâmico creme quando apropriado, mesa de madeira clara com fundo bege aconchegante e desfocado. Luz suave de janela lateral, tons naturais de café e caramelo, textura apetitosa sem brilho artificial. Não escreva texto, rótulos, marcas, logotipos ou marca d'água. Nenhuma pessoa ou mão. Uma fotografia única, sem colagem, sem divisão de painéis. Subject: Um copo alto de vidro com milk-shake cremoso de chocolate feito de leite e sorvete de chocolate. Textura homogênea, discreto fio de calda de chocolate no interior do copo, sem chantilly, sem canudo, sem bolachas, sem confeitos.",
+      "illustrative": true
+    },
+    {
+      "file": "public/images/espresso.webp",
+      "sourceFile": "outputs/source-images/espresso.png",
+      "useCase": "photorealistic-natural",
+      "tool": "built-in image_gen",
+      "prompt": "Use case: photorealistic-natural. Asset type: foto ilustrativa para cardápio digital brasileiro. Crie uma fotografia gastronômica editorial realista de alta qualidade, composição quadrada, produto inteiro centralizado ocupando 70% do quadro, vista 3/4 levemente elevada. Prato cerâmico creme quando apropriado, mesa de madeira clara com fundo bege aconchegante e desfocado. Luz suave de janela lateral, tons naturais de café e caramelo, textura apetitosa sem brilho artificial. Não escreva texto, rótulos, marcas, logotipos ou marca d'água. Nenhuma pessoa ou mão. Uma fotografia única, sem colagem, sem divisão de painéis. Subject: Uma pequena xícara de cerâmica creme contendo café espresso preto com crema dourada fina, sobre pires correspondente. Todo o contorno da xícara e do pires visível. Sem leite, sem espuma branca, sem canela e sem biscoitos.",
+      "illustrative": true
+    },
+    {
+      "file": "public/images/cheese-bread.webp",
+      "sourceFile": "outputs/source-images/cheese-bread.png",
+      "useCase": "photorealistic-natural",
+      "tool": "built-in image_gen",
+      "prompt": "Use case: photorealistic-natural. Asset type: foto ilustrativa para cardápio digital brasileiro. Crie uma fotografia gastronômica editorial realista de alta qualidade, composição quadrada, produto inteiro centralizado ocupando 70% do quadro, vista 3/4 levemente elevada. Prato cerâmico creme quando apropriado, mesa de madeira clara com fundo bege aconchegante e desfocado. Luz suave de janela lateral, tons naturais de café e caramelo, textura apetitosa sem brilho artificial. Não escreva texto, rótulos, marcas, logotipos ou marca d'água. Nenhuma pessoa ou mão. Uma fotografia única, sem colagem, sem divisão de painéis. Subject: Uma porção de seis pães de queijo brasileiros pequenos, redondos, dourados e irregulares, feitos de polvilho, queijo, leite, ovos e óleo. Um pão de queijo aberto ao meio revela o interior aerado e macio. Prato de cerâmica creme, sem recheios e sem molhos.",
+      "illustrative": true
+    },
+    {
+      "file": "public/images/vegan-brownie.webp",
+      "sourceFile": "outputs/source-images/vegan-brownie.png",
+      "useCase": "photorealistic-natural",
+      "tool": "built-in image_gen",
+      "prompt": "Use case: photorealistic-natural. Asset type: foto ilustrativa para cardápio digital brasileiro. Crie uma fotografia gastronômica editorial realista de alta qualidade, composição quadrada, produto inteiro centralizado ocupando 70% do quadro, vista 3/4 levemente elevada. Prato cerâmico creme quando apropriado, mesa de madeira clara com fundo bege aconchegante e desfocado. Luz suave de janela lateral, tons naturais de café e caramelo, textura apetitosa sem brilho artificial. Não escreva texto, rótulos, marcas, logotipos ou marca d'água. Nenhuma pessoa ou mão. Uma fotografia única, sem colagem, sem divisão de painéis. Subject: Dois quadrados de brownie vegano de chocolate com nozes: chocolate escuro, farinha de trigo, açúcar, óleo vegetal, água e nozes. Superfície com casquinha discreta, miolo úmido visível e pedaços de nozes. Sem ovos, sem leite, sem manteiga, sem sorvete e sem frutas. Prato de cerâmica creme.",
+      "illustrative": true
+    }
+  ]
+}
